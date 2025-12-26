@@ -1,0 +1,186 @@
+:root {
+    --orange: #FF6600;
+    --dark-grey: #2D2D2D;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    color: #333;
+    margin: 0;
+    overflow-x: hidden;
+    background-color: #fff;
+}
+
+.px-custom {
+    padding-left: 70px !important;
+    padding-right: 70px !important;
+}
+
+/* --- HEADER --- */
+.header-nav {
+    position: absolute;
+    width: 100%;
+    z-index: 1000;
+    height: 82px;
+    background: url('header.png') no-repeat center;
+    background-size: 100% 100%;
+    display: flex;
+    align-items: center;
+}
+.navbar { width: 100%; padding: 0; }
+.navbar-brand img { width: 251px; height: 70px; object-fit: contain; }
+.gap-links { gap: 60px; }
+.nav-link { color: #fff !important; font-weight: 500; font-size: 16px; transition: color 0.3s ease; }
+.nav-link:hover { color: #A0A0A0 !important; }
+.contact-phone { color: #fff !important; font-weight: 500; font-size: 20px; white-space: nowrap; }
+.custom-toggler { border: 1px solid #fff; }
+.custom-toggler .navbar-toggler-icon { filter: invert(1); }
+
+/* --- ЭКРАН 1 --- */
+.hero-section {
+    background: url('hero-bg.png') no-repeat center center/cover; 
+    height: 100vh;
+    min-height: 800px;
+    position: relative;
+    padding-top: 82px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+.hero-text-col { padding-top: 114px; }
+.hero-descriptor { display: flex; flex-direction: column; gap: 40px; max-width: 801px; position: relative; z-index: 2; }
+.hero-title { font-size: 72px; font-weight: 800; line-height: 0.95; margin: 0; }
+.text-orange { color: var(--orange); }
+.hero-subtitle { font-size: 24px; line-height: 1.2; margin: 0; }
+
+.btn-main-orange {
+    display: flex; justify-content: center; align-items: center;
+    width: 100%; max-width: 801px; height: 72px;
+    background: var(--orange); border-radius: 20px; border: none;
+    color: #FFFFFF !important; font-weight: 700; font-size: 18px;
+    text-transform: uppercase; text-decoration: none;
+}
+.btn-main-orange:hover { opacity: 0.9; color: #fff !important; }
+
+.hero-image-wrapper {
+    position: absolute; 
+    width: 791.1px; height: 497.44px;
+    left: 999.95px; top: 161.03px; 
+    z-index: 1;
+}
+.image-mask {
+    width: 100%; height: 100%;
+    -webkit-mask-image: url("data:image/svg+xml,%3Csvg width='792' height='498' viewBox='0 0 792 498' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M100 0C44.7715 0 0 44.7715 0 100V398C0 453.228 44.7715 498 100 498H692C747.228 498 792 453.228 792 398V100C792 44.7715 747.228 0 692 0H100ZM792 0C792 55.2285 747.228 100 692 100H792V0ZM0 498C0 442.772 44.7715 398 100 398L0 398V498Z' fill='black'/%3E%3C/svg%3E");
+    mask-image: url("data:image/svg+xml,%3Csvg width='792' height='498' viewBox='0 0 792 498' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M100 0C44.7715 0 0 44.7715 0 100V398C0 453.228 44.7715 498 100 498H692C747.228 498 792 453.228 792 398V100C792 44.7715 747.228 0 692 0H100ZM792 0C792 55.2285 747.228 100 692 100H792V0ZM0 498C0 442.772 44.7715 398 100 398L0 398V498Z' fill='black'/%3E%3C/svg%3E");
+    -webkit-mask-size: 100% 100%; mask-size: 100% 100%; -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat;
+}
+.girl-photo { width: 100%; height: 100%; object-fit: cover; }
+.star { position: absolute; width: 60px; height: 60px; z-index: 2; }
+.star-top { top: 15px; right: 15px; } 
+.star-bottom { bottom: 15px; left: 15px; }
+
+.tags-wrapper { margin-top: auto; }
+.col-custom-tag { flex: 0 0 auto; width: 16.6%; }
+.tag-card {
+    background: #fff; height: 100px; border-radius: 20px 20px 0 0;
+    display: flex; align-items: center; justify-content: center;
+    text-align: center; padding: 15px; font-size: 14px; color: #828282;
+}
+
+/* --- ЭКРАН 2 --- */
+.advantages-section { background-color: #fff; padding: 140px 0 100px; }
+.advantages-container { width: 1780px; margin: 0 auto; }
+.section-title { font-size: 48px; font-weight: 700; text-align: center; margin-bottom: 80px; color: var(--dark-grey); }
+
+.advantage-big-card {
+    background: #F6F6F6; border-radius: 40px; height: 330px; 
+    padding: 50px; position: relative; overflow: hidden;
+}
+.card-content { max-width: 58%; position: relative; z-index: 2; }
+.card-title { font-size: 32px; font-weight: 700; display: flex; align-items: center; margin-bottom: 20px; gap: 12px; }
+.star-mini-card { width: 32px; height: 32px; }
+.card-text { font-size: 18px; color: #828282; line-height: 1.4; }
+.card-img { position: absolute; bottom: 0; right: 0; height: auto; object-fit: contain; z-index: 1; }
+.img-phone { width: 360px; }
+.img-man { width: 340px; }
+.img-cart { width: 400px; }
+.img-laptop { width: 420px; }
+
+/* --- ЭКРАН 3 --- */
+.contacts-section { padding: 100px 0; background-color: #fff; }
+.contacts-container {
+    width: 1780px; margin: 0 auto; background: #F6F6F6; border-radius: 60px;
+    display: flex; overflow: hidden; align-items: stretch; min-height: 680px;
+}
+.contacts-info-side { flex: 1; padding: 80px 80px 80px 100px; display: flex; flex-direction: column; justify-content: center; }
+.contacts-title { font-size: 48px; font-weight: 700; margin-bottom: 30px; }
+.contacts-info-text { font-size: 20px; color: #828282; margin-bottom: 50px; max-width: 650px; }
+.contact-details { display: flex; flex-direction: column; gap: 35px; margin-bottom: 60px; }
+.contact-label { font-size: 14px; text-transform: uppercase; color: #828282; letter-spacing: 1px; }
+.contact-value { font-size: 24px; font-weight: 700; color: var(--dark-grey); }
+.messenger-row { display: flex; align-items: center; gap: 20px; }
+.tg-icon { width: 44px; height: 44px; }
+.contacts-image-side { flex: 1; display: flex; }
+.contact-img { width: 100%; height: 100%; object-fit: cover; object-position: left top; }
+
+/* --- FOOTER --- */
+.footer {
+    background: var(--dark-grey); padding: 80px 0 60px;
+    color: #fff; border-radius: 60px 60px 0 0;
+    position: relative; z-index: 2; margin-top: -30px;
+}
+.footer-inner { width: 1780px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 30px; text-align: center; }
+.footer-copyright { font-size: 18px; margin: 0; }
+.footer-links { display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; }
+.footer-links a { color: #828282; text-decoration: none; font-size: 14px; transition: color 0.3s; }
+.footer-links a:hover { color: #fff; }
+
+/* --- ФИНАЛЬНЫЙ АДАПТИВ --- */
+
+@media (max-width: 1800px) {
+    .advantages-container, .contacts-container, .footer-inner { width: calc(100% - 140px); }
+    .hero-image-wrapper { left: auto; right: 50px; }
+}
+
+@media (max-width: 1199px) {
+    .hero-title { font-size: 56px; }
+    .hero-image-wrapper { width: 600px; height: 380px; top: 220px; }
+    .contacts-container { flex-direction: column; border-radius: 40px; }
+    .contacts-image-side { height: 400px; }
+    .footer { border-radius: 40px 40px 0 0; }
+}
+
+@media (max-width: 991px) {
+    .px-custom { padding-left: 20px !important; padding-right: 20px !important; }
+    .navbar-collapse { background: var(--dark-grey); padding: 30px; border-radius: 20px; margin-top: 15px; }
+    .gap-links { gap: 20px; }
+    
+    .hero-section { height: auto; padding-bottom: 50px; }
+    .hero-text-col { padding-top: 60px; text-align: center; }
+    .hero-descriptor { margin: 0 auto; align-items: center; }
+    .hero-image-wrapper { position: relative; left: 0; right: 0; margin: 40px auto 0; width: 100%; max-width: 500px; height: 320px; }
+    
+    .col-custom-tag { width: 33.33%; }
+    .tag-card { border-radius: 10px; margin-bottom: 5px; height: 80px; }
+    
+    .section-title { font-size: 32px; margin-bottom: 40px; }
+    .advantage-big-card { height: auto; min-height: 300px; padding: 30px; }
+    .card-content { max-width: 100%; margin-bottom: 100px; }
+    .card-title { font-size: 24px; }
+    .card-img { width: 200px !important; }
+}
+
+@media (max-width: 576px) {
+    .hero-title { font-size: 38px; }
+    .hero-subtitle { font-size: 18px; }
+    .btn-main-orange { height: 60px; font-size: 14px; }
+    
+    .col-custom-tag { width: 50%; }
+    
+    .contacts-info-side { padding: 40px 20px; }
+    .contacts-title { font-size: 32px; }
+    .contact-value { font-size: 18px; }
+    
+    .footer-copyright { font-size: 14px; }
+    .footer-links { flex-direction: column; gap: 10px; }
+}
